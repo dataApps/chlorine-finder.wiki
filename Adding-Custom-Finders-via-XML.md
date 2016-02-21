@@ -24,7 +24,8 @@ A sample regular expression to detect hostnames is
 ```xml
 	<finder>
 		<name>HostNames</name>
-		<pattern>(\D|^)([a-zA-Z0-9](?:(?:[a-zA-Z0-9-]*|(?<!-)\.(?![-.]))*[a-zA-Z0-9]+)?)(\D|$)
+		<pattern>
+                (\D|^)([a-zA-Z0-9](?:(?:[a-zA-Z0-9-]*|(?<!-)\.(?![-.]))*[a-zA-Z0-9]+)?)(\D|$)
 		</pattern>
 		<enabled>true</enabled>
 	</finder>
