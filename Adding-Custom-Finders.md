@@ -27,7 +27,6 @@ A sample regular expression to detect hostnames is (\D|^)([a-zA-Z0-9](?:(?:[a-zA
 		<enabled>true</enabled>
 	</finder>
 ```
-
 For a complete XML file, see [finders_default.xml](https://github.com/dataApps/chlorine-finder/blob/master/src/main/resources/finders_default.xml)
 
 3. Include the finder.xml to the FinderEngine as follows:
@@ -56,7 +55,6 @@ It if possible define a new new Finder as a Java class. The steps are as below.
 		<enabled>true</enabled>
 	</finder>
 ```
-
 Make sure that the Finder class (com.example.PasswordFinder in the example) is in the classpath)
 
 3. Include the finder.xml to the FinderEngine as follows:
