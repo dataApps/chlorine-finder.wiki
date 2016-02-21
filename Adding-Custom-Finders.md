@@ -45,7 +45,7 @@ List<String> matches = engine.find("some text");
 
 It is possible to define a new Finder as a Java class. The steps are as below.
 
-* **Step 1** - Create a java class containing the Finder logic by implementing the interface -[io.dataapps.chlorine.finder.Finder](inder/javadoc/io/dataapps/chlorine/finder/Finder.html)
+* **Step 1** - Create a java class containing the Finder logic by implementing the interface - [io.dataapps.chlorine.finder.Finder](inder/javadoc/io/dataapps/chlorine/finder/Finder.html)
 
 * **Step 2** - Create an XML file - say finders.xml and add the finder definition
 
@@ -57,8 +57,10 @@ It is possible to define a new Finder as a Java class. The steps are as below.
 		<enabled>true</enabled>
 	</finder>
 ```
-Make sure that the Finder class (com.example.PasswordFinder in the example) is in the classpath)
-* **Step 3** -  Include the finder.xml to the FinderEngine as follows:
+For a complete XML file, see [finders_default.xml](https://github.com/dataApps/chlorine-finder/blob/master/src/main/resources/finders_default.xml)
+
+* **Step 3** -Make sure that the Finder class (com.example.PasswordFinder in the example) is in the classpath)
+* **Step 4** -  Include the finder.xml to the FinderEngine as follows:
 
 ```java
 FinderEngine engine = new FinderEngine("/path/to/finders.xml")
