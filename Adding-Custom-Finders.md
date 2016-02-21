@@ -1,6 +1,9 @@
 Chlorine-finder internally uses a set of _Finders_ to perform detection. 
+
 The Finders can be specified as a regular expression or a Java Class.
+
 Chlorine allows adding new Finders by declaring the Finders in an XML file. 
+
 New finders can also be added programmatically.  Its explained in [Adding Chlorine-Finders programmatically]
 
 ##Adding new Finders via XML file
