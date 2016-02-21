@@ -14,6 +14,8 @@ The steps to add a new Finder are below:
 * **Step 1** - Identify the regular expression. One good site to test regular expressions is http://regexpal.com.
 A sample regular expression to detect hostnames is
 ```
+ (\D|^)([a-zA-Z0-9](?:(?:[a-zA-Z0-9-]*|(?<!-)\.(?![-.]))*[a-zA-Z0-9]+)?)(\D|$)
+```
 
 
 * **Step 2** - Add the following code snippet to incorporate and use the regular expression as a Finder.
