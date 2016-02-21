@@ -4,7 +4,7 @@ The Finders can be specified as a regular expression or a Java Class.
 
 Chlorine allows adding new Finders by declaring the Finders in an XML file. 
 
-New finders can also be added programmatically. See [Adding Chlorine-Finders programmatically]
+New finders can also be added programmatically. See [Add Finders programmatically](https://github.com/dataApps/chlorine-finder/wiki/Adding-Finders-via-code)
 
 ##Adding new Finders via XML file
   
