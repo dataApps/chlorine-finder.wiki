@@ -29,6 +29,7 @@ A sample regular expression to detect hostnames is
 		<enabled>true</enabled>
 	</finder>
 ```
+Multiple finder definitions can be defined in one XML file.
 For a complete XML file, see [finders_default.xml](https://github.com/dataApps/chlorine-finder/blob/master/src/main/resources/finders_default.xml)
 
 * **Step 3** - Include the finder.xml to the FinderEngine as follows:
@@ -57,9 +58,11 @@ It is possible to define a new Finder as a Java class. The steps are as below.
 		<enabled>true</enabled>
 	</finder>
 ```
+Multiple finder definitions can be defined in one XML file.
 For a complete XML file, see [finders_default.xml](https://github.com/dataApps/chlorine-finder/blob/master/src/main/resources/finders_default.xml)
 
 * **Step 3** -Make sure that the Finder class (com.example.PasswordFinder in the example) is in the classpath)
+
 * **Step 4** -  Include the finder.xml to the FinderEngine as follows:
 
 ```java
