@@ -16,8 +16,10 @@ For Complex detection logic, one define a new Finder by implementing the Finder 
 Let's say, you want to add a new Finder which finds elements matching hostnames. Follow the 3 simple steps to add the new Finder. 
 
 1. Identify the regular expression. One good site to test regular expressions is http://regexpal.com.
-A sample regular expression to detect hostnames is (\D|^)([a-zA-Z0-9](?:(?:[a-zA-Z0-9-]*|(?<!-)\.(?![-.]))*[a-zA-Z0-9]+)?)(\D|$)
-
+A sample regular expression to detect hostnames is
+```
+ (\D|^)([a-zA-Z0-9](?:(?:[a-zA-Z0-9-]*|(?<!-)\.(?![-.]))*[a-zA-Z0-9]+)?)(\D|$)
+```
 2. Create an XML file - say finders.xml and add the finder definition
 ```xml
 	<finder>
