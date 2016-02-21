@@ -4,7 +4,7 @@ The Finders can be specified as a regular expression or a Java Class.
 
 Chlorine allows adding new Finders by declaring the Finders in an XML file. 
 
-New finders can also be added programmatically.  Its explained in [Adding Chlorine-Finders programmatically]
+New finders can also be added programmatically. See [Adding Chlorine-Finders programmatically]
 
 ##Adding new Finders via XML file
   
@@ -43,11 +43,11 @@ List<String> matches = engine.find("some text");
 
 ### Adding Java Class based Finders
 
-It if possible define a new new Finder as a Java class. The steps are as below.
+It is possible to define a new Finder as a Java class. The steps are as below.
 
-1. Create a java class containing the Finder logic by implementing the interface -[io.dataapps.chlorine.finder.Finder](inder/javadoc/io/dataapps/chlorine/finder/Finder.html)
+* **Step 1** - Create a java class containing the Finder logic by implementing the interface -[io.dataapps.chlorine.finder.Finder](inder/javadoc/io/dataapps/chlorine/finder/Finder.html)
 
-2.Create an XML file - say finders.xml and add the finder definition
+* **Step 2** - Create an XML file - say finders.xml and add the finder definition
 
 ```xml
 	<finder>
@@ -58,8 +58,7 @@ It if possible define a new new Finder as a Java class. The steps are as below.
 	</finder>
 ```
 Make sure that the Finder class (com.example.PasswordFinder in the example) is in the classpath)
-
-3. Include the finder.xml to the FinderEngine as follows:
+* **Step 3** -  Include the finder.xml to the FinderEngine as follows:
 
 ```java
 FinderEngine engine = new FinderEngine("/path/to/finders.xml")
