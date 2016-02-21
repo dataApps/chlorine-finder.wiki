@@ -2,7 +2,7 @@ By default, chlorine-finder supports detection of elements, listed in the table 
 The default elements are defined in [finders_default.xml](https://github.com/dataApps/chlorine-finder/blob/master/src/main/resources/finders_default.xml)
 
 | # | Element |  type | Enabled | Comments|
-| --- | --- |--- | --- |
+| --- | --- |--- | --- |---|
 | 1 | Email | regex | yes |
 | 2 | CreditCard | Java Class | yes | Luhn check enabled. Detects he following cards : Mastercard, Visa, AMEX, Diners Club, Discover, JCB
 | 3 | US Phone | regex | yes |
