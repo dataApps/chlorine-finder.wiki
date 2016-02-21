@@ -7,7 +7,8 @@ Consider the following code snippet:
  FinderEngine engine = new FinderEngine();
 
   
- Map<String, List<String>> matchesByType = engine.findWithType("My emails are a@example.com" +
+ Map<String, List<String>> matchesByType = 
+      engine.findWithType("My emails are a@example.com" +
   " and b@example.com, my phone number is 223-223-1234");
 
 ```
