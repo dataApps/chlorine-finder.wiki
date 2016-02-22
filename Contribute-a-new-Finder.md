@@ -10,11 +10,11 @@ We welcome all contributions. You can contribute features, enhancements, bug fix
 
 ##To contribute a new Finder with regular expressions
 
-Create a regular expression. Test it
-Give name to it
-Add the snippet to finders_default.xml
-Keep it disabled.
-Sample XML snippet below:
+* Create a regular expression. Test it
+* Give a name to it
+* Add the snippet to finders_default.xml
+* Keep it disabled.
+* Sample XML snippet below:
 
 ```xml
 <finder>
