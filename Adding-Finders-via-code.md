@@ -40,7 +40,7 @@ Note that we are using a [RegexFinder](https://dataapps.io/files/chlorine-finder
 
 It is possible to define a new Finder as a Java class. The steps are as below.
 
-* **Step 1** - Create a java class containing the Finder logic by implementing the interface - [io.dataapps.chlorine.finder.Finder](inder/javadoc/io/dataapps/chlorine/finder/Finder.html)
+* **Step 1** - Create a java class containing the Finder logic by implementing the interface - [io.dataapps.chlorine.finder.Finder](https://dataapps.io/files/chlorine-finder/javadoc/io/dataapps/chlorine/finder/Finder.html)
 A sample implementation is below :
 
 ```java
