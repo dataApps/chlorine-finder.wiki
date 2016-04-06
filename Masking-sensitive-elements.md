@@ -17,4 +17,7 @@ When mask function is invoked, Redactor find the sensitive elements using Finder
 
 ## Configuration
 
-The [MaskFactory](https://github.com/dataApps/chlorine-finder/blob/master/src/main/java/io/dataapps/chlorine/mask/MaskFactory.java) looks for [mask_default.xml](chlorine-finder/src/main/resources/mask_default.xml) file in its classpath.
+The [MaskFactory](https://github.com/dataApps/chlorine-finder/blob/master/src/main/java/io/dataapps/chlorine/mask/MaskFactory.java) looks for [mask_default.xml](https://github.com/dataApps/chlorine-finder/src/main/resources/mask_default.xml) file in its classpath.
+Based on this file, MaskFactory instantiates the Maskers.
+
+For Redactor, the replacements needs to be specified via a properties in the classpath.
